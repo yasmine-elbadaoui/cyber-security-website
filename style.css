@@ -1,0 +1,181 @@
+/* Body */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-image: url(photo1.jpeg);
+    background-size: cover;
+    background-attachment: fixed;
+    color: white;
+    min-height: 100vh;
+}
+
+/* Header */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 30px;
+    background-color: rgba(0,0,0,0.7);
+}
+
+/* Logo */
+header .logo {
+    height: 55px;
+}
+
+/* Navigation */
+.navigation {
+    display: flex;
+    gap: 20px;
+}
+
+.navigation a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.navigation a:hover {
+    color: rgb(39,147,147);
+}
+
+/* Accueil */
+.Accueil {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    text-align: center;
+    background-color: rgba(0,0,0,0.5);
+    padding: 20px;
+}
+
+.Accueil h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    color: rgb(10,157,157);
+}
+
+.Accueil p {
+    font-size: 18px;
+    max-width: 600px;
+    margin: 0 auto 20px;
+}
+
+.Accueil button {
+    background-color: rgb(39,147,147);
+    color: black;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.Accueil button:hover {
+    background-color: rgb(10,157,157);
+    color: white;
+}
+
+/* Menaces */
+.Menaces {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.Menaces .cards {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+/* Card */
+.Menaces .card {
+    background-color: rgba(0,0,0,0.4);
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+
+    /* amélioration */
+    box-shadow:0 0 15px rgba(0,0,0,0.5);
+}
+
+/* Images menaces */
+.Menaces #img1,
+.Menaces #img2{
+    width: 250px;
+    height: 250px;
+}
+
+/* Effet hover images */
+.card img:hover{
+    transform:scale(1.05);
+    transition:0.3s;
+}
+
+/* Conseils */
+.Conseils {
+    padding: 60px 20px;
+    background-color: rgba(0,0,0,0.5);
+}
+
+.Conseils .tips {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.Conseils h1 {
+    color: rgb(10,157,157);
+}
+
+.Conseils ul {
+    list-style: disc;
+    padding-left: 20px;
+}
+
+/* Contact */
+.Contact {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+/* Formulaire centré */
+.Contact form{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:10px;
+}
+
+.Contact form input {
+    padding: 8px;
+    width: 250px;
+    border-radius: 5px;
+    border: none;
+}
+
+.Contact form button {
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: none;
+    background-color: rgb(39,147,147);
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.Contact form button:hover {
+    background-color: rgb(10,157,157);
+    color: white;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: rgba(0,0,0,0.7);
+}
